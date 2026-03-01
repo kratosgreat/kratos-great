@@ -128,7 +128,8 @@ p {
   justify-content: center;
   height: 750px;
   padding-top: 100px;
-  background: #31344e url("images/new img/R17351_image1.webp") center no-repeat;
+  /* background: #31344e url("images/new img/R17351_image1.webp") center no-repeat; */
+  background: #31344e url("images/new img/Kratos.jpg");
   background-size: cover;
 }
 .intro__inner {
@@ -141,7 +142,8 @@ p {
   margin: 0 0 30px;
   font-family: "Open Sans", "sans-serif";
   font-size: 65px;
-  color: #dbd0d0;
+  /* color: #dbd0d0; */
+  color: #dd3434;
   font-weight: 700;
   text-transform: uppercase;
 }
