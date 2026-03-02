@@ -212,6 +212,12 @@ p {
   color: #6c7279;
 }
 
+.click {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2d3033;
+}
+
 /* Works
 ==================================================*/
 .works {
