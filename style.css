@@ -6,11 +6,13 @@ body {
   background-color: #ffffff;
   -webkit-font-smoothing: antialiased;
 }
+
 *,
 *:before,
 *:after {
   box-sizing: border-box;
 }
+
 h1,
 h2,
 h3,
@@ -19,6 +21,7 @@ h5,
 h6 {
   margin: 0;
 }
+
 p {
   margin: 0 0 10px;
 }
@@ -42,12 +45,14 @@ p {
   left: 0;
   z-index: 1000;
 }
+
 .header.fixed {
   height: auto;
   position: fixed;
   /* background-color: #31344e; */
   background-color: #7a856b;
 }
+
 /* .header.fixed.header__inner {
   padding-top: 15px;
   padding-bottom: 15px;
@@ -69,6 +74,7 @@ p {
   font-weight: 700;
   text-transform: uppercase;
 }
+
 .nav__link {
   margin-left: 50px;
   color: #fff;
@@ -76,9 +82,11 @@ p {
   opacity: 0.75;
   transition: opacity 0.2s linear;
 }
+
 .nav__link:first-child {
   margin-left: 0;
 }
+
 .nav__link:hover {
   opacity: 1;
 }
@@ -91,6 +99,7 @@ p {
   cursor: pointer;
   padding: 10px 2px;
 }
+
 .burger_item {
   display: block;
   width: 28px;
@@ -100,6 +109,7 @@ p {
   color: transparent;
   position: relative;
 }
+
 .burger_item:before,
 .burger_item:after {
   content: "";
@@ -111,10 +121,12 @@ p {
   z-index: 1;
   background-color: #fff;
 }
+
 .burger_item:before {
   width: 30px;
   top: -8px;
 }
+
 .burger_item:after {
   width: 26px;
   bottom: -8px;
@@ -132,12 +144,14 @@ p {
   background: #31344e url("images/new img/Kratos.jpg");
   background-size: cover;
 }
+
 .intro__inner {
   width: 100%;
   max-width: 970px;
   margin: 0 auto;
   text-align: center;
 }
+
 .intro__title {
   margin: 0 0 30px;
   font-family: "Open Sans", "sans-serif";
@@ -147,6 +161,7 @@ p {
   font-weight: 700;
   text-transform: uppercase;
 }
+
 .intro__subtitle {
   margin-bottom: 60px;
   font-size: 22px;
@@ -173,12 +188,15 @@ p {
   text-decoration: none;
   transition: 0.1s linear;
 }
+
 .btn--red {
   background-color: #e84545;
 }
+
 .btn--red:hover {
   background-color: #dd3434;
 }
+
 .btn--long {
   min-width: 280px;
 }
@@ -190,15 +208,18 @@ p {
   flex-wrap: wrap;
   margin: 95px 0;
 }
+
 .features__item {
   width: 33.33333%;
   text-align: center;
   padding: 0 40px;
   margin: 25px 0;
 }
+
 .features__icon {
   margin-bottom: 25px;
 }
+
 .features__title {
   margin-bottom: 20px;
   font-size: 14px;
@@ -206,6 +227,7 @@ p {
   font-weight: 700;
   text-transform: uppercase;
 }
+
 .features__text {
   font-size: 14px;
   line-height: 1.5;
@@ -224,6 +246,7 @@ p {
   display: flex;
   flex-wrap: wrap;
 }
+
 .works__item {
   width: 25%;
   height: 350px;
@@ -232,9 +255,11 @@ p {
   position: relative;
   overflow: hidden;
 }
+
 .works__item:hover .works__content {
   opacity: 1;
 }
+
 .works__photo {
   min-width: 100%;
   position: absolute;
@@ -243,6 +268,7 @@ p {
   z-index: 1;
   transform: translate3d(-50%, -50%, 0);
 }
+
 .works__content {
   display: flex;
   flex-direction: column;
@@ -258,6 +284,7 @@ p {
   z-index: 2;
   transition: opacity 0.2s linear;
 }
+
 .works__title {
   margin-bottom: 5px;
   font-size: 14px;
@@ -265,40 +292,55 @@ p {
   color: #fff;
   text-transform: uppercase;
 }
+
 .works__text {
   font-size: 14px;
   color: #fff;
 }
+
 .team {
   margin: 100px 0 70px;
 }
+
 .team__inner {
   display: flex;
   flex-wrap: wrap;
   margin: 0 -15px;
 }
+
 .team__item {
   width: 25%;
   padding: 0 15px;
   margin-bottom: 30px;
 }
+
 .team__photo {
   display: block;
   max-width: 100%;
   height: auto;
   margin-bottom: 20px;
 }
+
 .team__name {
   margin-bottom: 8px;
   font-size: 22px;
   color: #2d3033;
 }
+
 .team__prof {
   margin-bottom: 15px;
   font-size: 13px;
   color: #e84545;
   text-transform: uppercase;
 }
+
+.team__beforetext {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2d3033;
+  text-decoration: underline;
+}
+
 .team__text {
   font-size: 14px;
   line-height: 1.5;
@@ -311,9 +353,11 @@ p {
 .social {
   display: flex;
 }
+
 .social--footer {
   justify-content: center;
 }
+
 .social__item {
   display: flex;
   justify-content: center;
@@ -324,11 +368,13 @@ p {
   border: 1px solid #e8ecee;
   background-color: #d5d3d3ff;
 }
+
 .social--footer .social__item {
   background: none;
   border-width: 2px;
   border-radius: 2px;
 }
+
 .social--footer .social__item:hover {
   background-color: #ffffff;
   transition: 0.2s linear;
@@ -340,15 +386,18 @@ p {
   background-color: #53354a;
   overflow: hidden;
 }
+
 .reviews__item {
   display: flex;
   flex-wrap: wrap;
 }
+
 .reviews__photo {
   width: 50%;
   height: 350px;
   position: relative;
 }
+
 .reviews__img {
   position: absolute;
   top: 50%;
@@ -357,6 +406,7 @@ p {
   z-index: 1;
   transform: translateY(-50%);
 }
+
 .reviews__content {
   width: 50%;
   padding-left: 80px;
@@ -364,6 +414,7 @@ p {
   flex-direction: column;
   justify-content: center;
 }
+
 .reviews__text {
   font-family: "Cardo", sans-serif;
   font-style: italic;
@@ -372,6 +423,7 @@ p {
   color: #fff;
   margin-bottom: 25px;
 }
+
 .reviews__author {
   font-size: 13px;
   font-weight: 700;
@@ -385,12 +437,14 @@ p {
   margin: 90px 0;
   text-align: center;
 }
+
 .download__title {
   margin-bottom: 10px;
   font-size: 28px;
   color: #2d3033;
   font-weight: 300;
 }
+
 .download__text {
   margin-bottom: 30px;
   font-size: 13px;
@@ -404,16 +458,19 @@ p {
 .footer {
   background-color: #53354a;
 }
+
 .footer__inner {
   padding: 70px 0;
   display: flex;
   flex-wrap: wrap;
 }
+
 .footer__block {
   width: 33.33333%;
   text-align: center;
   padding: 0 15px;
 }
+
 .footer__title {
   margin-bottom: 10px;
   font-size: 14px;
@@ -421,12 +478,14 @@ p {
   color: #ffffff;
   text-transform: uppercase;
 }
+
 .footer__address {
   font-size: 14px;
   line-height: 1.5;
   font-style: normal;
   color: rgba(255, 255, 255, 0.5);
 }
+
 .footer__text {
   font-size: 14px;
   line-height: 1.5;
@@ -437,14 +496,17 @@ p {
 ==================================================*/
 .copyright {
   padding: 20px 0;
-  background-color: #7a856b;;
+  background-color: #7a856b;
+  ;
 }
+
 .copyright__text {
   text-align: center;
   font-size: 14px;
   color: #808080;
   line-height: 1.5;
 }
+
 .copyright__text span {
   color: #ffffff;
 }
@@ -452,6 +514,7 @@ p {
 /* Media
 ==================================================*/
 @media (max-width: 1300px) {
+
   /* Works */
   .works__item {
     width: 50%;
@@ -459,6 +522,7 @@ p {
 }
 
 @media (max-width: 860px) {
+
   /* Nav */
   .nav {
     display: none;
@@ -470,9 +534,11 @@ p {
     top: 100%;
     right: 0;
   }
+
   .nav.show {
     display: flex;
   }
+
   .nav__link {
     padding: 9px 15px;
   }
@@ -491,6 +557,7 @@ p {
   .features {
     margin: 40px 0;
   }
+
   .features__item {
     width: 50%;
   }
@@ -499,29 +566,35 @@ p {
   .team {
     margin: 60px 0 30px;
   }
+
   .team__item {
     width: 50%;
     text-align: center;
   }
+
   .team__photo {
     margin-left: auto;
     margin-right: auto;
   }
+
   /* Team */
   .social {
     justify-content: center;
   }
+
   /* Reviews */
   .reviews__photo {
     width: 100%;
     overflow: hidden;
     margin: 15px 0 40px;
   }
+
   .reviews__content {
     width: 100%;
     padding-left: 0;
     padding-bottom: 40px;
   }
+
   .reviews__img {
     min-width: 100%;
     /* width: 100%; */
@@ -530,68 +603,83 @@ p {
 }
 
 @media (max-width: 768px) {
+
   /* Intro */
   .intro {
     height: auto;
     padding-top: 130px;
     padding-bottom: 30px;
   }
+
   .intro__title {
     font-size: 30px;
   }
+
   .intro__subtitle {
     font-size: 16px;
     margin-bottom: 30px;
   }
+
   /* Featers */
   .features__item {
     width: 100%;
     padding-left: 0;
     padding-right: 0;
   }
+
   /* Works */
   .works__item {
     width: 100%;
     height: 300px;
   }
+
   .team__item {
     width: 100%;
   }
+
   /* Footer */
   .footer__inner {
     padding: 30px 0;
   }
+
   .footer__block {
     width: 100%;
     margin-bottom: 30px;
     padding-left: 0;
     padding-right: 0;
   }
+
   .footer__block:last-child {
     margin-bottom: 0;
   }
 }
 
 @media (max-width: 360px) {
+
   /* Reviews */
   .reviews__photo {
     margin: 0px 0px;
   }
+
   .reviews__img {
     right: -100px;
     margin-top: 5px;
   }
+
   .reviews__content {
     margin-top: 30px;
   }
+
   .reviews__text {
     font-size: 24px;
     margin-top: -25px;
   }
+
   /* Download */
   .download {
     margin: 50px 0;
   }
+
   .download__title {
     font-size: 24px;
   }
