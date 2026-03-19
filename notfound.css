@@ -1,0 +1,9 @@
+.notfound {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 10rem;
+}
+.bg-body {
+  background-color: dimgrey;
+}
